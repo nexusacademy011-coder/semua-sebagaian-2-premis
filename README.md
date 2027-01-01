@@ -1,0 +1,1 @@
+# semua-sebagaian-2-premis
